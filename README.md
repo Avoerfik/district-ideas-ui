@@ -24,3 +24,5 @@ npm run build     # сборка проекта
 npm test          # запуск автотестов (Vitest)
 npm run lint      # проверка оформления кода (ESLint)
 ```
+
+## Проверка CI
